@@ -1,8 +1,8 @@
 # The Known World · An Atlas of Ice and Fire
 
-[**Explore the map**](https://fictionalrealms.github.io/atlas-of-ice-and-fire/) · [Visit Winterfell](https://fictionalrealms.github.io/atlas-of-ice-and-fire/#scene/winterfell/3) · [Browse all nine landmarks](https://fictionalrealms.github.io/atlas-of-ice-and-fire/#landmarks)
+[**Explore the map**](https://fictionalrealms.github.io/atlas-of-ice-and-fire/) · [Visit Winterfell](https://fictionalrealms.github.io/atlas-of-ice-and-fire/#scene/winterfell/3) · [Browse all nine landmarks](https://fictionalrealms.github.io/atlas-of-ice-and-fire/#landmarks) · [Deploy your own site](DEPLOYMENT.md)
 
-[![The Known World, showing Westeros and the Free Cities](overview.jpg)](https://fictionalrealms.github.io/atlas-of-ice-and-fire/)
+[![The Known World, showing Westeros and the Free Cities](https://cdn.jsdelivr.net/gh/FictionalRealms/atlas-of-ice-and-fire@ee8c424d10d3724d00419cea35386661a53bc79d/overview.jpg)](https://fictionalrealms.github.io/atlas-of-ice-and-fire/)
 
 The Known World is an unofficial, noncommercial fan atlas of George R. R. Martin’s A Song of Ice and Fire. The published site serves the contents of `dist` directly. The browser requests all fonts, art, elevation data, textures, scripts and labels from the same origin. The external reference links are optional.
 
@@ -48,12 +48,3 @@ The films are original renders from the models. The site credits also link the f
 The interaction design takes inspiration from [Quartermaester](https://quartermaester.info/). Geographic data adapts [A Song of Ice and Fire Speculative World Map](https://github.com/mapbox/GOT-Inspired-Map/tree/master/GoTRelease), by cadaei, theMountainGoat and Tear, with contributions from Werthead and Other-in-Law, [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). Original data attribution is included in `cartography/data`. The eastern reconstruction is informed by [Abjiklam’s Known World](https://awoiaf.westeros.org/index.php/File:The_Known_World_-_Coordinates.svg), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), and the geography of [The Lands of Ice and Fire](https://www.fantasticmaps.com/2013/03/official-world-map-of-a-song-of-ice-and-fire/).
 
 The geographic adaptation, including reprojected charts, revised shorelines, landmarks, constructed relief, lettering, roads and paths, is shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Location notes and routes use the novels and [A Wiki of Ice and Fire](https://awoiaf.westeros.org/) as references. The geographic art and shields are original AI-assisted interpretations. A Song of Ice and Fire, its characters, locations and world are © George R. R. Martin. No affiliation or endorsement is implied. The Three.js and font licenses are included in the published files.
-
-## Publishing updates
-
-GitHub Pages serves the root of the `gh-pages` branch. After testing and committing changes to `dist/` on `main`, run the following commands from the repository root.
-
-```sh
-git push origin main
-git subtree push --prefix dist origin gh-pages
-```
