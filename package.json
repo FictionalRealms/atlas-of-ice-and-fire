@@ -1,0 +1,13 @@
+{
+  "name": "the-known-world",
+  "version": "1.0.0",
+  "description": "Interactive relief atlas of the five published A Song of Ice and Fire novels.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=esm --target=es2020 --minify --legal-comments=none --outfile=dist/atlas.js",
+    "check": "node check.mjs"
+  },
+  "dependencies": {"three": "0.188.0"},
+  "devDependencies": {"esbuild": "0.28.2"}
+}

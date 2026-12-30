@@ -1,0 +1,340 @@
+Westeros reference notes
+========================
+
+229 short gazetteer entries. 192 named GIS locations, plus 37 optional additions including Casterly Rock, Hardhome, The Wall, The Arbor, The Neck, Bear Island, The Citadel, Skagos, Old Wyk, Isle of Faces and The Kingsroad.
+
+Each key maps to [prose, associated house or order, A Wiki of Ice and Fire article title]. Associations describe the opening of A Game of Thrones or, in the case of ruins, historical builders or occupants. A family name is not a statement of present ownership. Journeys and plot developments are not included. The external wiki contains spoilers.
+
+The reference below for each entry was consulted at A Wiki of Ice and Fire. Wording is original. Use the third field for direct wiki links, replacing spaces with underscores. Namespace and capitalization matter. Use “Gift” for the territory. The article titled “The Gift” describes a TV episode. Use “Oakenshield (Wall)” for the Watch castle. “Oakenshield” links to an island.
+
+Map display and type corrections
+-------------------------------
+Keep original GIS names for lookups. Show typographical corrections in map labels separately.
+4 Old Stone Bridge Inn → Old Stone Bridge
+12 Ivy Inn → Ivy-covered Inn (descriptive label)
+17 Tumblers Falls → Tumbler’s Falls (town)
+28 Lady of the Leaves → Village of the Lady of the Leaves (descriptive label)
+31 Inn (They Ley with Lions) → Bracken Inn (descriptive label used to avoid plot spoilers)
+37 Lort Harroway’s Town → Lord Harroway’s Town
+38 Crossroads Inn → Inn at the Crossroads, also called the Crossroads Inn
+39 Saltpans is a port town
+41 Wickenden is a town
+56 Weeping Tower → Weeping Town (port town with a possible tower)
+60 Grandview is a seat of House Grandison with uncertain location and no confirmed type
+63 Fawnton is a seat of House Cafferen with uncertain location and no confirmed type
+64 Grassy Vale is a town, Grassfield Keep is the local castle
+68 Vulture’s Roost is a ruin
+81 Sunflower Hall → Sunhouse (corrected name per A Wiki of Ice and Fire)
+88 Tower of Joy is a ruin
+99 Shandystone is a ruin
+109 Clegane Hall → Clegane’s Keep (semi-canonical name)
+118 Golden Tooth → The Golden Tooth (castle)
+121 Pendric Hills and 125 Nunn’s Deep are gold mines of unknown precise location
+142 Baelish Keep → Baelish Tower (unnamed, often dubbed the Drearfort)
+143 Coldwater → Coldwater Burn
+144 Seagard is a town and castle
+147 Greywater Watch is a moving castle. Its location is always approximate
+157 Cerwyn → Castle Cerwyn
+169–184 are abandoned castles on the Wall at the opening of A Game of Thrones
+178 Oakensheild → Oakenshield
+183 Torches → The Torches
+198 Parchments is the seat of House Penrose with uncertain location and no confirmed type
+235 Pebbleton is a village
+236 Hammerhorn is a castle
+237 Nagga’s Ribs → Nagga’s Hill (the ribs stand on the hill above the water)
+238 Castle Goodbrother → Shatterstone (the Goodbrothers’ seat on Old Wyk)
+239 Ten Towers is a castle
+247 Lord Hewett’s Town is a port town on Oakenshield
+
+Skipped GIS IDs 13, 14, 20, 30, 36, 130, 146, 155, 158, 189. These are generic, unnamed, redundant, spoiler-sensitive or too uncertain. ID 100, Tall Trees Town, belongs to the Summer Islands.
+
+Places
+------
+1	King's Landing	https://awoiaf.westeros.org/index.php/King%27s_Landing
+2	Hayford Castle	https://awoiaf.westeros.org/index.php/Hayford
+3	Rosby	https://awoiaf.westeros.org/index.php/Rosby
+4	Old Stone Bridge Inn	https://awoiaf.westeros.org/index.php/Old_Stone_Bridge
+5	Brindlewood	https://awoiaf.westeros.org/index.php/Brindlewood
+6	Sow's Horn	https://awoiaf.westeros.org/index.php/Sow%27s_Horn
+7	Tumbleton	https://awoiaf.westeros.org/index.php/Tumbleton
+8	High Heart	https://awoiaf.westeros.org/index.php/High_Heart
+9	Duskendale	https://awoiaf.westeros.org/index.php/Duskendale
+10	Antlers	https://awoiaf.westeros.org/index.php/Antlers
+11	Stokeworth	https://awoiaf.westeros.org/index.php/Stokeworth
+12	Ivy Inn	https://awoiaf.westeros.org/index.php/Ivy-covered_inn
+15	Harrenhal	https://awoiaf.westeros.org/index.php/Harrenhal
+16	Rushing Falls	https://awoiaf.westeros.org/index.php/Rushing_Falls
+17	Tumblers Falls	https://awoiaf.westeros.org/index.php/Tumbler%27s_Falls
+18	Stoney Sept	https://awoiaf.westeros.org/index.php/Stoney_Sept
+19	Hollow Hill	https://awoiaf.westeros.org/index.php/Hollow_hill
+21	Acorn Hall	https://awoiaf.westeros.org/index.php/Acorn_Hall
+22	Pinkmaiden	https://awoiaf.westeros.org/index.php/Pinkmaiden_Castle
+23	Mummer's Ford	https://awoiaf.westeros.org/index.php/Mummer%27s_Ford
+24	Sherrer	https://awoiaf.westeros.org/index.php/Sherrer
+25	Wendish Town	https://awoiaf.westeros.org/index.php/Wendish_Town
+26	Lord Goodbrook's Village	https://awoiaf.westeros.org/index.php/Lord_Goodbrook%27s_village
+27	Sallydance	https://awoiaf.westeros.org/index.php/Sallydance
+28	Lady of the Leaves	https://awoiaf.westeros.org/index.php/Lady_of_the_Leaves
+29	Lord Lychester's Keep	https://awoiaf.westeros.org/index.php/Lord_Lychester%27s_keep
+31	Inn (They Ley with Lions)	https://awoiaf.westeros.org/index.php/Bracken_inn
+32	Riverrun	https://awoiaf.westeros.org/index.php/Riverrun
+33	Raventree Hall	https://awoiaf.westeros.org/index.php/Raventree_Hall
+34	Darry	https://awoiaf.westeros.org/index.php/Darry
+35	Inn of the Kneeling Man	https://awoiaf.westeros.org/index.php/Inn_of_the_Kneeling_Man
+37	Lort Harroway's Town	https://awoiaf.westeros.org/index.php/Lord_Harroway%27s_Town
+38	Crossroads Inn	https://awoiaf.westeros.org/index.php/Inn_at_the_crossroads
+39	Saltpans	https://awoiaf.westeros.org/index.php/Saltpans
+40	Quiet Isle	https://awoiaf.westeros.org/index.php/Quiet_Isle
+41	Wickenden	https://awoiaf.westeros.org/index.php/Wickenden
+42	Maidenpool	https://awoiaf.westeros.org/index.php/Maidenpool
+43	Rook's Rest	https://awoiaf.westeros.org/index.php/Rook%27s_Rest
+44	Dyre Den	https://awoiaf.westeros.org/index.php/Dyre_Den
+45	The Whispers	https://awoiaf.westeros.org/index.php/Whispers
+46	Dragonstone	https://awoiaf.westeros.org/index.php/Dragonstone
+47	Sharp Point	https://awoiaf.westeros.org/index.php/Sharp_Point
+48	Stonedance	https://awoiaf.westeros.org/index.php/Stonedance
+49	Haystack Hall	https://awoiaf.westeros.org/index.php/Haystack_Hall
+50	Bronzegate	https://awoiaf.westeros.org/index.php/Bronzegate
+51	Felwood	https://awoiaf.westeros.org/index.php/Felwood
+52	Storm's End	https://awoiaf.westeros.org/index.php/Storm%27s_End
+53	Griffin's Roost	https://awoiaf.westeros.org/index.php/Griffin%27s_Roost
+54	Rain House	https://awoiaf.westeros.org/index.php/Rain_House
+55	Greenstone	https://awoiaf.westeros.org/index.php/Greenstone
+56	Weeping Tower	https://awoiaf.westeros.org/index.php/Weeping_Town
+57	Mistwood	https://awoiaf.westeros.org/index.php/Mistwood
+58	Stonehelm	https://awoiaf.westeros.org/index.php/Stonehelm
+59	Crow's Nest	https://awoiaf.westeros.org/index.php/Crow%27s_Nest
+60	Grandview	https://awoiaf.westeros.org/index.php/Grandview
+61	Summerhall	https://awoiaf.westeros.org/index.php/Summerhall
+62	Blackhaven	https://awoiaf.westeros.org/index.php/Blackhaven
+63	Fawnton	https://awoiaf.westeros.org/index.php/Fawnton
+64	Grassy Vale	https://awoiaf.westeros.org/index.php/Grassy_Vale
+65	Wyl	https://awoiaf.westeros.org/index.php/Wyl_(castle)
+66	Ghaston Grey	https://awoiaf.westeros.org/index.php/Ghaston_Grey
+67	Yronwood	https://awoiaf.westeros.org/index.php/Yronwood
+68	Vulture's Roost	https://awoiaf.westeros.org/index.php/Vulture%27s_Roost
+69	Nightsong	https://awoiaf.westeros.org/index.php/Nightsong
+70	Ashford	https://awoiaf.westeros.org/index.php/Ashford
+71	Cider Hall	https://awoiaf.westeros.org/index.php/Cider_Hall
+72	Highgarden	https://awoiaf.westeros.org/index.php/Highgarden
+73	Horn Hill	https://awoiaf.westeros.org/index.php/Horn_Hill
+74	Brightwater Keep	https://awoiaf.westeros.org/index.php/Brightwater_Keep
+75	Bandallon	https://awoiaf.westeros.org/index.php/Bandallon
+76	Honeyholt	https://awoiaf.westeros.org/index.php/Honeyholt
+77	Oldtown	https://awoiaf.westeros.org/index.php/Oldtown
+78	Blackcrown	https://awoiaf.westeros.org/index.php/Blackcrown
+79	Three Towers	https://awoiaf.westeros.org/index.php/Three_Towers
+80	Uplands	https://awoiaf.westeros.org/index.php/Uplands
+81	Sunflower Hall	https://awoiaf.westeros.org/index.php/Sunhouse
+82	Blackmont	https://awoiaf.westeros.org/index.php/Blackmont
+83	High Hermitage	https://awoiaf.westeros.org/index.php/High_Hermitage
+84	Starfall	https://awoiaf.westeros.org/index.php/Starfall
+85	Sandstone	https://awoiaf.westeros.org/index.php/Sandstone
+86	Skyreach	https://awoiaf.westeros.org/index.php/Skyreach
+87	Kingsgrave	https://awoiaf.westeros.org/index.php/Kingsgrave
+88	Tower of Joy	https://awoiaf.westeros.org/index.php/Tower_of_joy
+89	Hellholt	https://awoiaf.westeros.org/index.php/Hellholt
+90	Vaith	https://awoiaf.westeros.org/index.php/Vaith
+91	Salt Shore	https://awoiaf.westeros.org/index.php/Salt_Shore
+92	Godsgrace	https://awoiaf.westeros.org/index.php/Godsgrace
+93	The Tor	https://awoiaf.westeros.org/index.php/Tor
+94	Ghost Hill	https://awoiaf.westeros.org/index.php/Ghost_Hill
+95	Lemonwood	https://awoiaf.westeros.org/index.php/Lemonwood
+96	Sunspear	https://awoiaf.westeros.org/index.php/Sunspear
+97	Planky Town	https://awoiaf.westeros.org/index.php/Planky_Town
+98	Water Gardens	https://awoiaf.westeros.org/index.php/Water_Gardens
+99	Shandystone	https://awoiaf.westeros.org/index.php/Shandystone
+101	Longtable	https://awoiaf.westeros.org/index.php/Longtable
+102	Bitterbridge	https://awoiaf.westeros.org/index.php/Bitterbridge
+103	Goldengrove	https://awoiaf.westeros.org/index.php/Goldengrove
+104	Red Lake	https://awoiaf.westeros.org/index.php/Red_Lake
+105	Old Oak	https://awoiaf.westeros.org/index.php/Old_Oak
+106	Crakehall	https://awoiaf.westeros.org/index.php/Crakehall
+107	Cornfield	https://awoiaf.westeros.org/index.php/Cornfield
+108	Silverhill	https://awoiaf.westeros.org/index.php/Silverhill
+109	Clegane Hall	https://awoiaf.westeros.org/index.php/Clegane%27s_Keep
+110	Tarbeck Hall	https://awoiaf.westeros.org/index.php/Tarbeck_Hall
+111	Lannisport	https://awoiaf.westeros.org/index.php/Lannisport
+112	Feastfires	https://awoiaf.westeros.org/index.php/Feastfires
+113	Kayce	https://awoiaf.westeros.org/index.php/Kayce
+114	Oxcross	https://awoiaf.westeros.org/index.php/Oxcross
+115	Sarsfield	https://awoiaf.westeros.org/index.php/Sarsfield
+116	Deep Den	https://awoiaf.westeros.org/index.php/Deep_Den
+117	Hornvale	https://awoiaf.westeros.org/index.php/Hornvale
+118	Golden Tooth	https://awoiaf.westeros.org/index.php/Golden_Tooth
+119	Wayfarer's Rest	https://awoiaf.westeros.org/index.php/Wayfarer%27s_Rest
+120	Castamere	https://awoiaf.westeros.org/index.php/Castamere
+121	Pendric Hills	https://awoiaf.westeros.org/index.php/Pendric_Hills
+122	The Crag	https://awoiaf.westeros.org/index.php/Crag
+123	Banefort	https://awoiaf.westeros.org/index.php/Banefort
+124	Ashemark	https://awoiaf.westeros.org/index.php/Ashemark
+125	Nunn's Deep	https://awoiaf.westeros.org/index.php/Nunn%27s_Deep
+126	Stone Mill	https://awoiaf.westeros.org/index.php/Stone_Mill
+127	Stone Hedge	https://awoiaf.westeros.org/index.php/Stone_Hedge
+128	Fairmarket	https://awoiaf.westeros.org/index.php/Fairmarket
+129	Oldstones	https://awoiaf.westeros.org/index.php/Oldstones
+131	The Bloody Gate	https://awoiaf.westeros.org/index.php/Bloody_Gate
+132	The Eyrie	https://awoiaf.westeros.org/index.php/Eyrie
+133	Strongsong	https://awoiaf.westeros.org/index.php/Strongsong
+134	Heart's Home	https://awoiaf.westeros.org/index.php/Heart%27s_Home
+135	Redfort	https://awoiaf.westeros.org/index.php/Redfort
+136	Ironoaks	https://awoiaf.westeros.org/index.php/Ironoaks
+137	Old Anchor	https://awoiaf.westeros.org/index.php/Old_Anchor
+138	Runestone	https://awoiaf.westeros.org/index.php/Runestone
+139	Gulltown	https://awoiaf.westeros.org/index.php/Gulltown
+140	Longbow Hall	https://awoiaf.westeros.org/index.php/Longbow_Hall
+141	Snakewood	https://awoiaf.westeros.org/index.php/Snakewood
+142	Baelish Keep	https://awoiaf.westeros.org/index.php/Drearfort
+143	Coldwater	https://awoiaf.westeros.org/index.php/Coldwater_Burn
+144	Seagard	https://awoiaf.westeros.org/index.php/Seagard
+145	The Twins	https://awoiaf.westeros.org/index.php/Twins
+147	Greywater Watch	https://awoiaf.westeros.org/index.php/Greywater_Watch
+148	Moat Cailin	https://awoiaf.westeros.org/index.php/Moat_Cailin
+149	Sisterton	https://awoiaf.westeros.org/index.php/Sisterton
+150	Oldcastle	https://awoiaf.westeros.org/index.php/Oldcastle
+151	White Harbor	https://awoiaf.westeros.org/index.php/White_Harbor
+152	Ramsgate	https://awoiaf.westeros.org/index.php/Ramsgate
+153	Widow's Watch	https://awoiaf.westeros.org/index.php/Widow%27s_Watch
+154	Hornwood	https://awoiaf.westeros.org/index.php/Hornwood
+156	The Dreadfort	https://awoiaf.westeros.org/index.php/Dreadfort
+157	Cerwyn	https://awoiaf.westeros.org/index.php/Castle_Cerwyn
+159	Winterfell	https://awoiaf.westeros.org/index.php/Winterfell
+160	Crofters' Village	https://awoiaf.westeros.org/index.php/Crofters%27_village
+161	Tumbledown Tower	https://awoiaf.westeros.org/index.php/Tumbledown_Tower
+162	Deepwood Motte	https://awoiaf.westeros.org/index.php/Deepwood_Motte
+163	Last Hearth	https://awoiaf.westeros.org/index.php/Last_Hearth
+164	Karhold	https://awoiaf.westeros.org/index.php/Karhold
+165	Queenscrown	https://awoiaf.westeros.org/index.php/Queenscrown
+166	Castle Black	https://awoiaf.westeros.org/index.php/Castle_Black
+167	Mole's Town	https://awoiaf.westeros.org/index.php/Mole%27s_Town
+168	Shadow Tower	https://awoiaf.westeros.org/index.php/Shadow_Tower
+169	Westwatch-by-the-Bridge	https://awoiaf.westeros.org/index.php/Westwatch-by-the-Bridge
+170	Sentinel Stand	https://awoiaf.westeros.org/index.php/Sentinel_Stand
+171	Greyguard	https://awoiaf.westeros.org/index.php/Greyguard
+172	Stonedoor	https://awoiaf.westeros.org/index.php/Stonedoor
+173	Hoarfrost Hill	https://awoiaf.westeros.org/index.php/Hoarfrost_Hill
+174	Icemark	https://awoiaf.westeros.org/index.php/Icemark
+175	Nightfort	https://awoiaf.westeros.org/index.php/Nightfort
+176	Deep Lake	https://awoiaf.westeros.org/index.php/Deep_Lake
+177	Queensgate	https://awoiaf.westeros.org/index.php/Queensgate
+178	Oakensheild	https://awoiaf.westeros.org/index.php/Oakenshield_(Wall)
+179	Woodswatch-by-the-Pool	https://awoiaf.westeros.org/index.php/Woodswatch-by-the-Pool
+180	Sable Hall	https://awoiaf.westeros.org/index.php/Sable_Hall
+181	Rimegate	https://awoiaf.westeros.org/index.php/Rimegate
+182	Long Barrow	https://awoiaf.westeros.org/index.php/Long_Barrow
+183	Torches	https://awoiaf.westeros.org/index.php/Torches
+184	Greenguard	https://awoiaf.westeros.org/index.php/Greenguard
+185	Eastwatch-by-the-Sea	https://awoiaf.westeros.org/index.php/Eastwatch-by-the-Sea
+186	Whitetree	https://awoiaf.westeros.org/index.php/Whitetree
+187	Craster's Keep	https://awoiaf.westeros.org/index.php/Craster%27s_Keep
+188	Fist of the First Men	https://awoiaf.westeros.org/index.php/Fist_of_the_First_Men
+190	Pennytree	https://awoiaf.westeros.org/index.php/Pennytree
+197	Evenfall Hall	https://awoiaf.westeros.org/index.php/Evenfall_Hall
+198	Parchments	https://awoiaf.westeros.org/index.php/Parchments
+230	Flint's Finger	https://awoiaf.westeros.org/index.php/Flint%27s_Finger
+231	Barrowton	https://awoiaf.westeros.org/index.php/Barrowton
+232	Torrhen's Square	https://awoiaf.westeros.org/index.php/Torrhen%27s_Square
+234	Pyke	https://awoiaf.westeros.org/index.php/Pyke
+235	Pebbleton	https://awoiaf.westeros.org/index.php/Pebbleton
+236	Hammerhorn	https://awoiaf.westeros.org/index.php/Hammerhorn
+237	Nagga's Ribs	https://awoiaf.westeros.org/index.php/Nagga%27s_hill
+238	Castle Goodbrother	https://awoiaf.westeros.org/index.php/Shatterstone
+239	Ten Towers	https://awoiaf.westeros.org/index.php/Ten_Towers
+240	Faircastle	https://awoiaf.westeros.org/index.php/Faircastle
+247	Lord Hewett's Town	https://awoiaf.westeros.org/index.php/Lord_Hewett%27s_Town
++	Casterly Rock	https://awoiaf.westeros.org/index.php/Casterly_Rock
++	Hardhome	https://awoiaf.westeros.org/index.php/Hardhome
++	The Wall	https://awoiaf.westeros.org/index.php/Wall
++	Skagos	https://awoiaf.westeros.org/index.php/Skagos
++	The Arbor	https://awoiaf.westeros.org/index.php/Arbor
++	Bear Island	https://awoiaf.westeros.org/index.php/Bear_Island
++	The Neck	https://awoiaf.westeros.org/index.php/Neck
++	The Citadel	https://awoiaf.westeros.org/index.php/Citadel
++	Old Wyk	https://awoiaf.westeros.org/index.php/Old_Wyk
++	Isle of Faces	https://awoiaf.westeros.org/index.php/Isle_of_Faces
++	The Kingsroad	https://awoiaf.westeros.org/index.php/Kingsroad
++	Driftmark	https://awoiaf.westeros.org/index.php/Driftmark
++	Lordsport	https://awoiaf.westeros.org/index.php/Lordsport
++	Great Wyk	https://awoiaf.westeros.org/index.php/Great_Wyk
++	Harlaw	https://awoiaf.westeros.org/index.php/Harlaw
++	Tarth	https://awoiaf.westeros.org/index.php/Tarth
++	The Gift	https://awoiaf.westeros.org/index.php/Gift
++	Gates of the Moon	https://awoiaf.westeros.org/index.php/Gates_of_the_Moon
++	Gods Eye	https://awoiaf.westeros.org/index.php/Gods_Eye
++	The Red Keep	https://awoiaf.westeros.org/index.php/Red_Keep
++	The Hightower	https://awoiaf.westeros.org/index.php/Hightower
++	Ruby Ford	https://awoiaf.westeros.org/index.php/Ruby_ford
++	The Kingswood	https://awoiaf.westeros.org/index.php/Kingswood
++	The Wolfswood	https://awoiaf.westeros.org/index.php/Wolfswood
++	The Frostfangs	https://awoiaf.westeros.org/index.php/Frostfangs
++	The Haunted Forest	https://awoiaf.westeros.org/index.php/Haunted_forest
++	The Gorge	https://awoiaf.westeros.org/index.php/Gorge
++	Bridge of Skulls	https://awoiaf.westeros.org/index.php/Bridge_of_Skulls
++	The Trident	https://awoiaf.westeros.org/index.php/Trident
++	The Fingers	https://awoiaf.westeros.org/index.php/Fingers
++	The Three Sisters	https://awoiaf.westeros.org/index.php/Three_Sisters
++	Mountains of the Moon	https://awoiaf.westeros.org/index.php/Mountains_of_the_Moon
++	The Red Mountains	https://awoiaf.westeros.org/index.php/Red_Mountains
++	Great Sept of Baelor	https://awoiaf.westeros.org/index.php/Great_Sept_of_Baelor
++	Dragonpit	https://awoiaf.westeros.org/index.php/Dragonpit
++	Dragonmont	https://awoiaf.westeros.org/index.php/Dragonmont
++	Starry Sept	https://awoiaf.westeros.org/index.php/Starry_Sept
+
+Supplemental checks
+-------------------
+Aegon's High Hill	https://awoiaf.westeros.org/index.php/Aegon%27s_High_Hill
+Iron Throne	https://awoiaf.westeros.org/index.php/Iron_Throne
+Battle of the Bells	https://awoiaf.westeros.org/index.php/Battle_of_the_Bells
+Ashford Meadow	https://awoiaf.westeros.org/index.php/Ashford_Meadow
+Cockleswent	https://awoiaf.westeros.org/index.php/Cockleswent
+Torrentine	https://awoiaf.westeros.org/index.php/Torrentine
+Fever River	https://awoiaf.westeros.org/index.php/Fever_River
+Blackwater Rush	https://awoiaf.westeros.org/index.php/Blackwater_Rush
+Wendwater	https://awoiaf.westeros.org/index.php/Wendwater
+Dornish Marches	https://awoiaf.westeros.org/index.php/Dornish_Marches
+New Castle	https://awoiaf.westeros.org/index.php/New_Castle
+Wolf's Den	https://awoiaf.westeros.org/index.php/Wolf%27s_Den
+Slayne	https://awoiaf.westeros.org/index.php/Slayne
+High road	https://awoiaf.westeros.org/index.php/High_road
+Maesters	https://awoiaf.westeros.org/index.php/Maesters
+Dawn	https://awoiaf.westeros.org/index.php/Dawn
+Crownlands	https://awoiaf.westeros.org/index.php/Crownlands
+Stormlands	https://awoiaf.westeros.org/index.php/Stormlands
+Iron Islands	https://awoiaf.westeros.org/index.php/Iron_Islands
+Hardstone Hills	https://awoiaf.westeros.org/index.php/Hardstone_Hills
+Oakenshield	https://awoiaf.westeros.org/index.php/Oakenshield
+House Grandison	https://awoiaf.westeros.org/index.php/House_Grandison
+House Cafferen	https://awoiaf.westeros.org/index.php/House_Cafferen
+House Estermont	https://awoiaf.westeros.org/index.php/House_Estermont
+House Fossoway of Cider Hall	https://awoiaf.westeros.org/index.php/House_Fossoway_of_Cider_Hall
+House Florent	https://awoiaf.westeros.org/index.php/House_Florent
+House Beesbury	https://awoiaf.westeros.org/index.php/House_Beesbury
+House Tarly	https://awoiaf.westeros.org/index.php/House_Tarly
+House Mertyns	https://awoiaf.westeros.org/index.php/House_Mertyns
+House Cuy	https://awoiaf.westeros.org/index.php/House_Cuy
+House Errol	https://awoiaf.westeros.org/index.php/House_Errol
+House Fell	https://awoiaf.westeros.org/index.php/House_Fell
+House Gargalen	https://awoiaf.westeros.org/index.php/House_Gargalen
+House Lydden	https://awoiaf.westeros.org/index.php/House_Lydden
+House Vance of Wayfarer's Rest	https://awoiaf.westeros.org/index.php/House_Vance_of_Wayfarer%27s_Rest
+House Brax	https://awoiaf.westeros.org/index.php/House_Brax
+House Marbrand	https://awoiaf.westeros.org/index.php/House_Marbrand
+House Manwoody	https://awoiaf.westeros.org/index.php/House_Manwoody
+House Blackmont	https://awoiaf.westeros.org/index.php/House_Blackmont
+House Crakehall	https://awoiaf.westeros.org/index.php/House_Crakehall
+House Merryweather	https://awoiaf.westeros.org/index.php/House_Merryweather
+House Serrett	https://awoiaf.westeros.org/index.php/House_Serrett
+House Dayne of High Hermitage	https://awoiaf.westeros.org/index.php/House_Dayne_of_High_Hermitage
+House Hornwood	https://awoiaf.westeros.org/index.php/House_Hornwood
+House Redfort	https://awoiaf.westeros.org/index.php/House_Redfort
+House Penrose	https://awoiaf.westeros.org/index.php/House_Penrose
+House Hunter	https://awoiaf.westeros.org/index.php/House_Hunter
+House Belmore	https://awoiaf.westeros.org/index.php/House_Belmore
+House Lynderly	https://awoiaf.westeros.org/index.php/House_Lynderly
+House Corbray	https://awoiaf.westeros.org/index.php/House_Corbray
+House Tarth	https://awoiaf.westeros.org/index.php/House_Tarth
+House Goodbrother	https://awoiaf.westeros.org/index.php/House_Goodbrother
+House Goodbrother of Shatterstone	https://awoiaf.westeros.org/index.php/House_Goodbrother_of_Shatterstone
+House Whent	https://awoiaf.westeros.org/index.php/House_Whent
+House Clegane	https://awoiaf.westeros.org/index.php/House_Clegane
+

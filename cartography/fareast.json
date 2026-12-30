@@ -1,0 +1,317 @@
+{
+  "The Jade Sea": [
+    "Ships from Qarth can follow the forested northern shore to the ports of Yi Ti. Those bound for the eastern outlet leave the island of Leng behind and make for Asshai.",
+    "Jade Sea",
+    "Sea",
+    "Known World",
+    "Open water east of Great Moraq, south of Yin, west of Leng and just north of the crescent of Marahai."
+  ],
+  "The Jade Gates": [
+    "Qarth commands this narrow passage north of Great Moraq. At its eastern end, the Qartheen have fortified harbors on opposite shores of the little island of Qal.",
+    "Jade Gates",
+    "Strait",
+    "Jade Sea",
+    "Water between the tip of Qarth and the northern coast of Great Moraq, immediately west of Qal."
+  ],
+  "Great Moraq": [
+    "Dense forest covers the south of the largest island on the known charts. Prevailing winds favor the western shore, where most of the island’s people live and the trading ships call.",
+    "Great Moraq",
+    "Island",
+    "Jade Sea",
+    "The largest island southeast of Qarth. Place inland near its broad middle, below the Jade Gates and above the Cinnamon Straits."
+  ],
+  "Faros": [
+    "A river meets the sea at Faros on the more populous western shore of Great Moraq. The people of this port worship a deity called the Stone Cow.",
+    "Faros",
+    "City",
+    "Great Moraq",
+    "Northwestern river mouth of Great Moraq, on the west side, south of Qarth. Avoid the separate southern harbor of Port Moraq."
+  ],
+  "Port Moraq": [
+    "Homeward bound from the Jade Sea, merchants often put in here before the long crossing west. Rainforest presses down to the port from the interior of Great Moraq.",
+    "Port Moraq",
+    "City",
+    "Great Moraq",
+    "At the far southern point of Great Moraq on the Cinnamon Straits, facing the Isle of Elephants."
+  ],
+  "Cinnamon Straits": [
+    "Sailors can enter the Jade Sea by rounding Great Moraq to the south. The islands scattered along this route supply the cinnamon that gives the passage its name.",
+    "Cinnamon Straits",
+    "Strait",
+    "Jade Sea",
+    "Open water just southwest of Great Moraq’s southern tip, between the smaller islands and Port Moraq. Northwest of the Isle of Elephants."
+  ],
+  "Marahai": [
+    "The island curves like a sickle in the middle of the Jade Sea. Two smaller islands within its embrace regularly send up plumes of smoke and flame.",
+    "Marahai",
+    "Island",
+    "Jade Sea",
+    "Midway between Great Moraq and Leng, south of Yin. Place on the large crescent island itself, not its two volcanic islets."
+  ],
+  "Leng": [
+    "The northern cities of Leng recall the ports of Yi Ti across the water. On the southern coast, the native Lengii founded Turrani, a port made wealthy by spices and gemstones.",
+    "Leng",
+    "Island",
+    "Jade Sea",
+    "Broad jungle island in the northeastern Jade Sea, south of Jinqi, west of Asshai and northeast of Marahai."
+  ],
+  "Ulthos": [
+    "Across the straits from Asshai, an unnamed river cuts through a dark jungle. The charts available in Westeros show too little shore to settle whether Ulthos is an island or a continent.",
+    "Ulthos",
+    "Landmass",
+    "Known World",
+    "Forested land at the extreme southeast of the world map, south of the Saffron Straits. Use the inland side of the visible northwestern coastline."
+  ],
+  "Saffron Straits": [
+    "The Jade Sea narrows at Asshai, then widens again around the island of Ulos. Eastbound ships pass between the Shadow Lands and the little-known northern shores of Ulthos.",
+    "Saffron Straits",
+    "Strait",
+    "Jade Sea",
+    "Water east and a little south of Asshai, between the southeastern coast of Essos and Ulthos. Avoid Ulos in the wider eastern reach."
+  ],
+  "Asshai": [
+    "At the mouth of the Ash, black stone streets and palaces stretch along both banks. Sailors tell of a city so vast and so sparsely settled that only one house in ten shows a light at night.",
+    "Asshai",
+    "City",
+    "Shadow Lands",
+    "Where the Ash reaches the Jade Sea at the southwestern point of the Shadow Lands, north shore of the western entrance to the Saffron Straits."
+  ],
+  "The Shadow Lands": [
+    "Pale ghost grass grows taller than a rider in these valleys above the Saffron Straits. Legends from Asshai tell of a forgotten people who first tamed dragons here.",
+    "Shadow Lands",
+    "Region",
+    "Essos",
+    "Mountainous peninsula east of Leng and north of the Saffron Straits. Keep between the Mountains of the Morn and Asshai, clear of Stygai on the Ash."
+  ],
+  "Stygai": [
+    "Where two branches of the Ash meet, the cliffs draw close around the ruins. Legend gives the City of the Night only a few moments of direct sunlight each day, just at noon.",
+    "Stygai",
+    "Ruin",
+    "Shadow Lands",
+    "At the confluence on the Ash in the Vale of Shadows, upstream northeast of Asshai and southwest of the Hidden Sea."
+  ],
+  "Mountains of the Morn": [
+    "These peaks bend southeast from the frontier of Yi Ti. The Ash rises among them and flows down through the Shadow Lands to the black port of Asshai.",
+    "Mountains of the Morn",
+    "Mountains",
+    "Essos",
+    "Curving eastern range beyond Yi Ti. Label on the spine southeast of the Five Forts and northwest of the Hidden Sea, north of the Shadow Lands."
+  ],
+  "The Hidden Sea": [
+    "Travelers’ tales put two cities on opposite shores of this mountain lake. To the northwest, people are said to fly on leather wings. Across the water stands Carcosa.",
+    "Hidden Sea",
+    "Lake",
+    "Mountains of the Morn",
+    "Small enclosed lake high in the southeast end of the Mountains of the Morn, northeast of the Shadow Lands. Carcosa occupies the southeast bank."
+  ],
+  "Carcosa": [
+    "On the far shore of the Hidden Sea, legend places the court of an exiled sorcerer. He claims the title of yellow emperor of Yi Ti, a dynasty gone for a thousand years.",
+    "Carcosa",
+    "City",
+    "Mountains of the Morn",
+    "Southeastern shore of the Hidden Sea, across from the City of the Winged Men. The city is legendary."
+  ],
+  "The Five Forts": [
+    "Five strongholds of fused black stone guard the gap between the Bleeding Sea and the mountains. Each can shelter ten thousand soldiers. The forts are older than the empire they defend.",
+    "Five Forts",
+    "Fortresses",
+    "Yi Ti",
+    "Midpoint of the line from the southeast tip of the Bleeding Sea to the northwest end of the Mountains of the Morn. The forts run northwest to southeast."
+  ],
+  "Yi Ti": [
+    "The stone roads of the Eunuch Emperors link villages, farms and jungle cities across the Golden Empire. Successive dynasties moved the imperial court between the western hills and the ports of the Jade Sea.",
+    "Yi Ti",
+    "Region",
+    "Essos",
+    "Forested country between the inland seas and the northern Jade Sea shore, east of Tiqui and west of the Mountains of the Morn. Center inland above Yin."
+  ],
+  "Yin": [
+    "Where a river from the forests meets the Jade Sea, the azure emperors hold court in a palace said to be larger than all of King’s Landing.",
+    "Yin",
+    "City",
+    "Yi Ti",
+    "Forest river mouth on the central north coast of the Jade Sea, southeast of Asabhad and west of Jinqi. Marahai lies offshore to the south."
+  ],
+  "Asabhad": [
+    "The coastal road from Qarth enters Yi Ti at this wooded river mouth. Some caravans turn inland here for the long journey across the empire to the Mountains of the Morn.",
+    "Asabhad",
+    "City",
+    "Yi Ti",
+    "Westernmost YiTish port, at the first forested river mouth on the northwestern Jade Sea coast east of the Bones, northwest of Yin."
+  ],
+  "Jinqi": [
+    "The river from the Bleeding Sea spreads into a delta near Jinqi. The maroon emperors moved their court here to defend the eastern frontier against raids from the Shadow Lands.",
+    "Jinqi",
+    "City",
+    "Yi Ti",
+    "North of Leng and east of Yin, on the Jade Sea by the delta of the north–south river from the Bleeding Sea."
+  ],
+  "Tiqui": [
+    "The purple emperors once ruled from these western hills. Today the markets of Tiqui draw caravans from Trader Town in the north and Bayasabhad across the desert to the west.",
+    "Tiqui",
+    "City",
+    "Yi Ti",
+    "Western hills of Yi Ti at the southeast corner of the Great Sand Sea. Due south of Trader Town and east of Bayasabhad."
+  ],
+  "Trader Town": [
+    "Caravans taking opposite ways around the Great Sand Sea meet again in this sprawling garrison town. Beyond its northern approaches the grass thins into the plains of the Jogos Nhai.",
+    "Trader Town",
+    "City",
+    "Yi Ti",
+    "On the strip of land between the eastern rim of the Great Sand Sea and the westernmost lakes of the Shrinking Sea. North of Tiqui."
+  ],
+  "The Shrinking Sea": [
+    "One name on the charts now serves for a handful of lakes. As the inland sea receded, separate pools remained between the grasslands of the Jogos Nhai and the northern border of Yi Ti.",
+    "Shrinking Sea",
+    "Lake",
+    "Essos",
+    "Inland group of remnant lakes directly east of Trader Town, below the plains of the Jogos Nhai. Use the largest remaining pool."
+  ],
+  "The Bleeding Sea": [
+    "A plant in bloom turns the water of this inland sea the color of blood. A river carries its waters south through the forests of Yi Ti to the delta at Jinqi.",
+    "Bleeding Sea",
+    "Lake",
+    "Essos",
+    "Large inland sea southeast of the Jogos Nhai plains and north of Jinqi. The Five Forts lie at its southeastern tip. Avoid the island at the north end."
+  ],
+  "The Great Sand Sea": [
+    "Before the Dry Times, rivers and lakes watered the heartland of ancient Hyrkoon. Some maesters believe a much larger inland sea once filled this desert basin east of the Bones.",
+    "Great Sand Sea",
+    "Desert",
+    "Essos",
+    "Long arid basin immediately east of the Bone Mountains. Between Samyriana on the western rim and Trader Town on the eastern rim."
+  ],
+  "The Steel Road": [
+    "Battles over this northern crossing gave the Steel Road its name. Beyond the gates of Kayakayanaya, the road skirts the desert before turning south to Trader Town.",
+    "Steel Road",
+    "Pass",
+    "Bone Mountains",
+    "Northernmost of three great passes. Anchor at the crest between Vaes Dothrak to the west and Kayakayanaya to the east, above the Great Sand Sea."
+  ],
+  "The Stone Road": [
+    "The middle crossing of the Bones climbs from the ruined city of Vaes Jini. On the eastern descent, caravans pass directly beneath the walls of Samyriana.",
+    "Stone Road",
+    "Pass",
+    "Bone Mountains",
+    "Middle pass through the Bones. Anchor on the ridge between Vaes Jini to the west and Samyriana to the east, level with the middle of the Great Sand Sea."
+  ],
+  "The Sand Road": [
+    "From Qarth the road runs north through the red desert, then turns east into the Dry Bones. Water is scarce on this southernmost crossing to Bayasabhad.",
+    "Sand Road",
+    "Pass",
+    "Bone Mountains",
+    "Southernmost pass, north of Qarth and immediately west of Bayasabhad, in the Dry Bones east of the Red Waste."
+  ],
+  "Kayakayanaya": [
+    "Black basalt, iron and yellow bone make up the walls guarding the eastern end of the Steel Road. Warriors wrapped in furs ride alongside caravans coming through the pass.",
+    "Kayakayanaya",
+    "City",
+    "Bone Mountains",
+    "North of the other fortress cities, at the eastern exit of the Steel Road. Northwest of the Great Sand Sea, east of Vaes Dothrak."
+  ],
+  "Samyriana": [
+    "The builders of Samyriana cut the city directly into the grey mountainside. Here and in its two sister cities, the daughters of the ruling Great Fathers train as mounted warriors.",
+    "Shamyriana",
+    "City",
+    "Bone Mountains",
+    "Eastern end of the Stone Road, midway along the west edge of the Great Sand Sea. Between Kayakayanaya and Bayasabhad. Also spelled Shamyriana."
+  ],
+  "Bayasabhad": [
+    "The City of Serpents still guards the pass out of the Dry Bones. From its gates, a caravan bound for Tiqui must round the southern end of the Great Sand Sea.",
+    "Bayasabhad",
+    "City",
+    "Bone Mountains",
+    "Southernmost of the three fortress cities, just east of the Sand Road pass, southwest of the Great Sand Sea. West of Tiqui."
+  ],
+  "The Grey Waste": [
+    "South of the forests of Mossovy, two stretches of the Cannibal Sands flank a freezing desert. Raiders from the waste strike as far southwest as the Five Forts.",
+    "Grey Waste",
+    "Desert",
+    "Essos",
+    "Near the far eastern edge, directly south of Mossovy, northeast of K’Dath and between the two patches of Cannibal Sands."
+  ],
+  "Mossovy": [
+    "The grey woods run along the Shivering Sea to the edge of western charts. The Sarnori once sailed this far, and stories of shapechangers and demon hunters still reach the west.",
+    "Mossovy",
+    "Forest",
+    "Essos",
+    "Broad forest on the far northeastern shore of Essos, east of Nefer and N’ghai, south of the Thousand Islands and north of the Grey Waste."
+  ],
+  "Nefer": [
+    "Fog curls around the chalk cliffs of the last city of N’ghai. From the harbor it looks like a small town, but travelers claim that nine parts in ten lie underground.",
+    "Nefer",
+    "City",
+    "N'ghai",
+    "River mouth on the northern shore of Essos directly south of the Thousand Islands, east of Leviathan Sound and west of Mossovy."
+  ],
+  "The Thousand Islands": [
+    "Ibbenese chartmakers count fewer than three hundred islands here. At low tide, sailors report seeing carvings of fish-headed gods on the shore, lending weight to tales of a drowned kingdom.",
+    "Thousand Islands",
+    "Islands",
+    "Shivering Sea",
+    "Central island of the dense archipelago in the northeastern Shivering Sea, north of Nefer and northwest of Mossovy."
+  ],
+  "Plains of the Jogos Nhai": [
+    "Striped zorses carry the Jogos Nhai across grass too sparse for ordinary horses. A war chief leads each band in battle, while a moonsinger settles disputes and tends the sick.",
+    "Plains of the Jogos Nhai",
+    "Grassland",
+    "Essos",
+    "Open plain south of Leviathan Sound, north of the Shrinking Sea, east of the Howling Hills and west of the Bleeding Sea."
+  ],
+  "Leviathan Sound": [
+    "Beyond the Howling Hills, a few islands break the surface of this northern bay. Enormous whales called leviathans gather in its waters to mate and bear their calves.",
+    "Leviathan Sound",
+    "Bay",
+    "Shivering Sea",
+    "Broad bay east of the northern Bone Mountains, immediately north of the Jogos Nhai plains and northeast of the Howling Hills."
+  ],
+  "Kingdom of the Ifequevron": [
+    "A river runs from the sacred lake at Vaes Dothrak through these northern woods. Dothraki riders traditionally avoid the forest out of respect or fear for the people they call wood walkers.",
+    "Kingdom of the Ifequevron",
+    "Forest",
+    "Essos",
+    "Mainland forest due north of Vaes Dothrak, east of the Bay of Tusks and below New Ibbish. West of the northern Bone Mountains."
+  ],
+  "Omber": [
+    "The pastures of Omber fill a small peninsula northeast of Sarnor. Its rulers send tribute to the Dothraki every year to keep the riders at bay.",
+    "Kingdom of Omber",
+    "Region",
+    "Essos",
+    "Peninsula projecting north between the Sarne delta to the southwest and the Bay of Tusks to the east."
+  ],
+  "Bay of Tusks": [
+    "A river from the ruined cities of the interior empties into this arm of the Shivering Sea. Omber forms its western shore, with the great forest of the Ifequevron beyond the eastern headland.",
+    "Bay of Tusks",
+    "Bay",
+    "Shivering Sea",
+    "Water east of the Omber peninsula, west of the forested point of the Ifequevron, north of the river mouth."
+  ],
+  "Saath": [
+    "The white walls of Saath shelter the last surviving city of ancient Sarnor. Its people still call themselves the Tall Men and trade with Morosh across the Sarne delta.",
+    "Saath",
+    "City",
+    "Sarnor",
+    "On the western side of the Sarne delta where it meets the Shivering Sea, southwest of Morosh, north of Vaes Khadokh."
+  ],
+  "The Sarne": [
+    "Streams from the grasslands converge on a northward course to the Shivering Sea. An old Valyrian road crosses the river between the ruins of Vaes Khadokh and Sarnath.",
+    "Sarne",
+    "River",
+    "Sarnor",
+    "Main northbound branch immediately south of the delta at Saath and Morosh, east of the Forest of Qohor. The upper tributaries vary between maps."
+  ],
+  "Sarnor": [
+    "The Tall Men raised their cities along the Sarne and the lakes of a vanished inland sea. Legend traces their kings back to the Fisher Queens who ruled those shores.",
+    "Kingdom of Sarnor",
+    "Region",
+    "Essos",
+    "Grassland east of the Forest of Qohor and Vaes Khadokh, southwest of Omber, north of the Dothraki Sea. Center between the Sarne and the Silver Sea lakes."
+  ],
+  "Sarnath": [
+    "The high king of Sarnor kept a palace said to hold a thousand rooms in this city of tall towers. The Dothraki call its ruins Vaes Khewo, the City of Worms.",
+    "Vaes Khewo",
+    "Ruin",
+    "Sarnor",
+    "Southern Sarnor, on the southwestern branch of the Sarne east of Vaes Khadokh. Use the site marked Vaes Khewo or Sarnath of the Tall Towers."
+  ]
+}

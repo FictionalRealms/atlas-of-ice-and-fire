@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1c29">
+<title>The Known World · An Atlas of Ice and Fire</title>
+<meta name="description" content="Explore a 3D relief map of A Song of Ice and Fire. Zoom into castles, walk the map in panoramas and short films, and follow journeys through the novels.">
+<link rel="icon" href="art/dragon.webp">
+<link rel="preload" href="fonts/garamond.woff2" as="font" crossorigin>
+<link rel="preload" href="fonts/cinzel.woff2" as="font" crossorigin>
+<link rel="preload" href="geo/surface.webp" as="image">
+<link rel="preload" href="geo/relief.png" as="image">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="visits.css">
+<script src="atlas.js" type="module"></script>
+</head>
+<body>
+<main id="map" tabindex="0" role="application" aria-label="The Known World, interactive map. Arrow keys pan, plus and minus zoom, Q and E rotate, W and S tilt. Press slash to search." aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight + - Q E W S /">
+ <canvas id="relief"></canvas><div id="shade"></div><canvas id="ink"></canvas>
+</main>
+<div id="interface">
+ <header class="mast">
+  <button class="masthead" data-do="home" aria-label="The Known World · Return to Westeros">
+   <img src="art/dragon.webp" alt="" width="61" height="61">
+   <span class="brand"><span>The Known World</span><span class="subtitle">A Song of Ice and Fire</span></span>
+  </button>
+  <div class="find glass" role="search" id="find">
+   <label for="query" aria-label="Search places, houses and characters" id="magnify"></label>
+   <input id="query" type="search" placeholder="Search the atlas" aria-label="Search the atlas" autocomplete="off" autocapitalize="off" spellcheck="false" aria-controls="suggestions" aria-expanded="false">
+   <kbd>/</kbd><button type="button" aria-label="Close search" data-do="cancelSearch" id="cancelSearch"></button>
+  </div>
+  <button id="visit-world" class="glass" data-do="landmarks" aria-label="Explore landmarks in 3D, panoramas and short films"></button>
+  <div id="suggestions" class="glass results" role="region" aria-label="Search results" hidden></div>
+ </header>
+ <div class="top-tools" id="top"></div>
+ <div id="navmap" class="navmap">
+  <button id="compass" aria-label="Reset north. Drag to rotate." data-tip="Face north · Drag to rotate" data-do="north"></button>
+  <div id="zoom" class="glass"></div>
+  <div id="view" class="glass"></div>
+ </div>
+ <button id="enter-here" class="glass" hidden></button>
+ <nav class="dock glass" id="dock" aria-label="Atlas tools"></nav>
+ <div id="distance"><button id="scale" data-do="units" aria-label="Change distance units"><span id="unitLabel"></span><span id="rule"></span></button><button id="keyTip" data-do="controls" aria-label="Map controls"></button></div>
+ <aside id="pane" class="glass" aria-label="Atlas" hidden></aside>
+ <div id="message" role="status" aria-live="polite" hidden></div>
+ <div class="tip" role="tooltip" hidden id="tooltip"></div>
+</div>
+<dialog id="modal" class="glass"></dialog>
+<div id="loading"><img src="art/dragon.webp" alt="" width="83" height="83"><strong>The Known World</strong><div class="load-line"></div><div id="loadState" role="status">Drawing the atlas</div></div>
+<noscript>This atlas needs JavaScript to display the interactive map.</noscript>
+</body>
+</html>

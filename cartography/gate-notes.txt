@@ -1,0 +1,430 @@
+JOURNEYS  ·  CHAPTER GATES
+Editorial reference only. The material below contains spoilers through A Dance with Dragons. Keep chapter evidence and raw files outside the visible atlas UI.
+
+Reading order and indexing
+A Wiki of Ice and Fire gives chapter titles and order at https://awoiaf.westeros.org/index.php/Chapters
+Use whole-book numbering, with 0 for each prologue. A chapter is safe after it has been read. Use -1 if nothing in the book has been read, including its prologue. The gate is inclusive. Each array in gates.json follows the exact order of stops in journeys.json. Do not collapse repeated visits. The integers refer to chapters of the book identified on that stop.
+
+Book 1  A Game of Thrones       0 prologue, 1–72, no epilogue                  73 entries
+Book 2  A Clash of Kings        0 prologue, 1–69, no epilogue                  70 entries
+Book 3  A Storm of Swords       0 prologue, 1–80, 81 epilogue                  82 entries
+Book 4  A Feast for Crows       0 prologue, 1–45, no epilogue                  46 entries
+Book 5  A Dance with Dragons    0 prologue, 1–71, 72 epilogue                  73 entries
+Total 344 sections. Editorial afterwords, appendices, reading samples and introductions are excluded. Books four and five overlap in time. Use publication order, including for actions reported in passing and only dramatized later. A gate of 999 would mean the complete book is required. No such fallback is needed with the corrections below.
+
+Required corrections for full spoiler protection
+The following four gates are keyed to the corrected wording. The original text contains details established only in a later book. If using the original wording, suppress these stops until the listed later chapter. A 999 in their original book would still be too early.
+Arya Stark · stop 4 · King’s Landing · Book 1, chapter 65 · Syrio Forel teaches Arya to fight. Later, Yoren pulls her from the crowd at the Great Sept.  [The escape from the city is confirmed in Book 2, chapter 1.]
+Theon Greyjoy · stop 4 · Whispering Wood · Book 1, chapter 63 · After the ambush, Theon urges Robb to execute the captured Jaime.  [Theon’s recollection of nearly fighting Jaime comes in Book 2, chapter 37.]
+Samwell Tarly · stop 5 · Fist of the First Men · Book 2, chapter 43 · Jon gives Sam an old horn and a handful of dragonglass arrowheads.  [The dagger is explicitly tied to Sam in Book 3, chapter 18.]
+Sansa Stark · stop 7 · Gates of the Moon · Book 3, chapter 80 · Traveling as Alayne, Sansa passes the foot of the Giant’s Lance on her way to the Eyrie.  [Nestor’s earlier meeting with Sansa is recalled in Book 4, chapters 10 and 41.]
+
+Additional precision edits
+Tyrion Lannister · stop 9 · King’s Landing · Book 2, chapter 3 · Tyrion arrives on Joffrey’s nameday and presents his father’s letter to the council.  [The tourney had been called off just before his entrance.]
+Catelyn Stark · stop 15 · Storm’s End · Book 2, chapter 31 · Catelyn tries to reconcile the Baratheon brothers at a tense parley.  [The original line implies a battle occurs as planned.]
+
+Implementation cautions
+Gate the destination, note and incoming leg, including any intermediate geometry. Omit all hidden destinations from the camera bounds, stop totals, final labels, route summaries, subtitles, itinerary previews, search, keyboard navigation and share-link restoration. If no stops are safe, hide the route entirely. Historic or geographic details about a landmark can remain independently visible if they do not name an unrevealed traveler or event.
+Two cliffhangers deserve special care. Arya’s escape from the wedding camp becomes clear in Book 3, chapter 65, after the scene ends in chapter 52. Theon’s escape with the bride becomes clear in Book 5, chapter 62, after their jump at the end of chapter 51. A note merely describing the leap could be released at chapter 51.
+Robb’s victory at Oxcross is reported in Book 2, chapter 32. The hidden track is explained in chapter 39. Ashemark is safe on its own in chapter 35 but held to 39 to avoid exposing the next leg or reversing the visible route. If the Oxcross note only says “Robb surprises Stafford Lannister’s army outside Oxcross,” his gates for stops 6 and 7 could be 32 and 35.
+Some geographic legs come from the Journeys map in The Lands of Ice and Fire, reflected in the linked location articles. They have no separate viewpoint chapter. The gates for Daenerys’s approach to the grasslands and Brienne’s approach to Bitterbridge follow the first safe point after the trip or character introduction. They do not imply a scene takes place in each town. Other stops refer to journeys recounted to a viewpoint character or recalled later. The chapter gate covers the full note.
+Point-of-view names and article links can reveal later events themselves. Treat them as internal references. Expose only a chapter number or chapter title that the reader has already reached.
+
+Evidence by stop
+The first link on each row is the chapter used as the gate. Further links cover earlier setup, later confirmations or geographic context. The four corrected stops link both the safe chapter and the later disclosure. Stop numbers are one-based.
+
+Jon Snow
+01 · Winterfell · Book 1, chapter 10 (Jon II) · Jon gives Arya her parting gift as the riders prepare to leave.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_10
+02 · Castle Black · Book 1, chapter 48 (Jon VI) · The oath in the grove comes after training and assignments.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_48
+03 · Whitetree · Book 2, chapter 13 (Jon II) · Whitetree and the giant tree are described.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_13
+04 · Craster's Keep · Book 2, chapter 23 (Jon III) · Gilly asks Jon to take her with the Watch.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_23
+05 · Fist of the First Men · Book 2, chapter 34 (Jon IV) · Ghost uncovers both the volcanic glass and horn.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_34
+06 · Skirling Pass · Book 2, chapter 51 (Jon VI) · Jon frees Ygritte in this chapter. Chapter 53 confirms his choice.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_51  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_53
+07 · Fist of the First Men · Book 3, chapter 15 (Jon II) · Jon reaches the scene with Mance’s host.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_15
+08 · Greyguard · Book 3, chapter 41 (Jon V) · The ascent starts in chapter 30. The descent near Greyguard is established in chapter 41.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_41  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_30  https://awoiaf.westeros.org/index.php/Jon_Snow
+09 · Queenscrown · Book 3, chapter 41 (Jon V) · The attack gives Jon a chance to flee.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_41
+10 · Mole's Town · Book 3, chapter 48 (Jon VI) · Jon warns the village on his way to Castle Black.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_48
+11 · Castle Black · Book 3, chapter 79 (Jon XII) · The election result is revealed after Sam’s negotiations in chapter 78.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_79  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_78
+12 · Mole's Town · Book 5, chapter 21 (Jon V) · Jon delivers food to the people sheltering in the village.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_21
+13 · Castle Black · Book 5, chapter 58 (Jon XII) · The Watch’s opposition surfaced in chapter 53. The crossing itself occurs here.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_58  https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_53
+
+Daenerys Targaryen
+01 · Pentos · Book 1, chapter 11 (Daenerys II) · Wedding gifts from Drogo and Illyrio.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_11
+02 · Ghoyan Drohe · Book 1, chapter 23 (Daenerys III) · The riders have reached the grasslands. Their earlier route is reconstructed from the published journey map.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_23  https://awoiaf.westeros.org/index.php/Ghoyan_Drohe
+03 · Norvos · Book 1, chapter 23 (Daenerys III) · The same eastward journey is past Norvos by the time the riders reach the plains.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_23  https://awoiaf.westeros.org/index.php/Daenerys_Targaryen
+04 · Qohor · Book 1, chapter 23 (Daenerys III) · The forest crossing precedes the first view of the plains.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_23  https://awoiaf.westeros.org/index.php/Daenerys_Targaryen
+05 · Vaes Khadokh · Book 1, chapter 23 (Daenerys III) · The journey map identifies the ruined city on this earlier leg.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_23  https://awoiaf.westeros.org/index.php/Vaes_Khadokh
+06 · Vaes Dothrak · Book 1, chapter 46 (Daenerys V) · Wait for the pregnancy ritual and prophecy, beyond the first arrival at the city.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_46
+07 · Lhazarene Village · Book 1, chapter 61 (Daenerys VII) · The encounter with Mirri Maz Duur follows the raid.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_61
+08 · Vaes Tolorro · Book 2, chapter 12 (Daenerys I) · Dany’s three riders scout from the city.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_12
+09 · Qarth · Book 2, chapter 48 (Daenerys IV) · The earlier invitation is followed by entry into the House of the Undying.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_48  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_27  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_40
+10 · Astapor · Book 3, chapter 27 (Daenerys III) · The new course and the orders to release slaves are both established.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_27  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_8  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_23  https://awoiaf.westeros.org/index.php/Fall_of_Astapor  https://awoiaf.westeros.org/index.php/Unsullied
+11 · Yunkai · Book 3, chapter 42 (Daenerys IV) · The people welcome her after the battle.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42
+12 · Meereen · Book 3, chapter 71 (Daenerys VI) · The final decision to remain comes after the earlier siege chapter.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57
+13 · Dragonstone Hill · Book 5, chapter 71 (Daenerys X) · Daenerys recalls the flight and explains her name for Drogon’s lair.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_71
+
+Arya Stark
+01 · Winterfell · Book 1, chapter 10 (Jon II) · Jon gives Arya Needle while she packs.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_10
+02 · Ruby Ford · Book 1, chapter 15 (Sansa I) · The encounter by the Trident includes Nymeria’s attack.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_15
+03 · Darry · Book 1, chapter 16 (Eddard III) · The king hears Arya’s account.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_16
+04 · King's Landing · Book 1, chapter 65 (Arya V) · Use the correction above. Yoren intervenes at the execution. The journey out of the city is only certain in the next book.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_65  https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_22  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_1
+05 · Gods Eye · Book 2, chapter 14 (Arya IV) · Arya makes it into the tunnel beneath the burning barn.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_14
+06 · Harrenhal · Book 2, chapter 64 (Arya X) · The escape through the sally port uses Jaqen’s coin.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_64  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_47
+07 · Inn of the Kneeling Man · Book 3, chapter 17 (Arya III) · Harwin recognizes her in chapter 13. Hot Pie’s decision to stay is confirmed here.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_17  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_13
+08 · Lord Lychester's Keep · Book 3, chapter 22 (Arya IV) · The visit to Lychester comes during the search for Beric.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_22
+09 · High Heart · Book 3, chapter 22 (Arya IV) · Arya hears the woman’s dreams on the hill.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_22
+10 · Acorn Hall · Book 3, chapter 22 (Arya IV) · Gendry and Arya tussle at the hall.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_22
+11 · Stoney Sept · Book 3, chapter 29 (Arya V) · The Huntsman arrives with Sandor.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_29
+12 · Hollow Hill · Book 3, chapter 34 (Arya VI) · The accusation and duel both take place.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_34
+13 · High Heart · Book 3, chapter 43 (Arya VIII) · The second encounter with the seer is distinctly later.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43
+14 · Lord Goodbrook's Village · Book 3, chapter 43 (Arya VIII) · Arya flees and is taken by Sandor.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43
+15 · Lord Harroway's Town · Book 3, chapter 47 (Arya IX) · Arya and Sandor cross the flooded river.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_47
+16 · The Twins · Book 3, chapter 65 (Arya XII) · Chapter 52 deliberately leaves Arya’s fate unresolved. Her next chapter confirms her escape with Sandor.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_65  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_52
+17 · Crossroads Inn · Book 3, chapter 74 (Arya XIII) · Arya recovers the sword.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74
+18 · Saltpans · Book 3, chapter 74 (Arya XIII) · Her coin secures a place aboard the ship.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74
+19 · Braavos · Book 4, chapter 22 (Arya II) · Arya arrives at the temple in chapter 6. This chapter reveals what she does with Needle.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_22  https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_6
+
+Tyrion Lannister
+01 · Winterfell · Book 1, chapter 9 (Tyrion I) · Tyrion finishes an overnight reading session.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_9
+02 · Castle Black · Book 1, chapter 21 (Tyrion III) · The commander asks for men before Tyrion goes up the Wall again.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_21
+03 · Winterfell · Book 1, chapter 24 (Bran IV) · Tyrion presents the design to Bran and Luwin.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_24
+04 · Crossroads Inn · Book 1, chapter 31 (Tyrion IV) · Catelyn gives the order in chapter 28. Tyrion’s account confirms his surrender.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_31  https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_28
+05 · The Bloody Gate · Book 1, chapter 34 (Catelyn VI) · The travelers reach the Vale after being attacked.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_34
+06 · The Eyrie · Book 1, chapter 40 (Catelyn VII) · Bronn’s victory resolves the trial.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_40
+07 · Green Fork · Book 1, chapter 62 (Tyrion VIII) · The battle includes Tyrion’s role in the vanguard.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_62
+08 · Crossroads Inn · Book 1, chapter 69 (Tyrion IX) · Tywin dispatches Tyrion as acting Hand.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_69
+09 · King's Landing · Book 2, chapter 3 (Tyrion I) · Arrival is shown in chapter 2. The letter is read before the council in chapter 3. See precision edit above.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_3  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_2
+10 · Pentos · Book 5, chapter 1 (Tyrion I) · Tyrion reaches Illyrio’s home after the sea crossing.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_1
+11 · Ghoyan Drohe · Book 5, chapter 8 (Tyrion III) · He meets the crew on the Little Rhoyne.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_8
+12 · Ny Sar · Book 5, chapter 14 (Tyrion IV) · The turtle appears as the boat passes Ny Sar.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_14
+13 · Dagger Lake · Book 5, chapter 18 (Tyrion V) · The night passage past the pirates is recounted here.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_18  https://awoiaf.westeros.org/index.php/Dagger_Lake
+14 · The Sorrows (Chroyane) · Book 5, chapter 18 (Tyrion V) · The stone men attack and Tyrion falls into the river.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_18
+15 · Selhorys · Book 5, chapter 27 (Tyrion VII) · He is taken in chapter 22. The identity of his captor is explicit here.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_27  https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_22
+16 · Volantis · Book 5, chapter 33 (Tyrion VIII) · Penny appears in chapter 27. All three are now aboard ship.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_33  https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_27
+17 · The Gulf of Grief · Book 5, chapter 40 (Tyrion IX) · The storm, long delay, and slaver sail all appear here.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_40
+18 · Meereen · Book 5, chapter 57 (Tyrion XI) · The pit performance is seen in chapter 52. Here Plumm agrees to take Tyrion, before the paperwork in chapter 66.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_57  https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_52  https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_66
+
+Sansa Stark
+01 · Winterfell · Book 1, chapter 7 (Arya I) · Robert proposes the match in chapter 4. Sansa’s response is apparent during the sewing lesson.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_7  https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_4  https://awoiaf.westeros.org/index.php/Sansa_Stark
+02 · Crossroads Inn · Book 1, chapter 15 (Sansa I) · Sansa sees Ser Ilyn in camp.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_15
+03 · Ruby Ford · Book 1, chapter 15 (Sansa I) · Sansa and Joffrey encounter Arya and Mycah.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_15
+04 · Darry · Book 1, chapter 16 (Eddard III) · Sansa answers her father and the king.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_16
+05 · King's Landing · Book 1, chapter 29 (Sansa II) · Sansa attends the tourney in Ned’s honor.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_29
+06 · Baelish Keep · Book 3, chapter 68 (Sansa VI) · The new name and the tower in the Fingers are established.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_68
+07 · Gates of the Moon · Book 3, chapter 80 (Sansa VII) · Use the correction above. Sansa has reached the Eyrie. Her first meeting with Nestor is a later recollection.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_80  https://awoiaf.westeros.org/index.php/Sansa_Stark  https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_10  https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_41
+08 · The Eyrie · Book 3, chapter 80 (Sansa VII) · She makes the model of Winterfell in the snow.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_80
+09 · Gates of the Moon · Book 4, chapter 41 (Alayne II) · Alayne guides Robert down from the Eyrie as winter draws near.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_41
+
+Eddard Stark
+01 · Winterfell · Book 1, chapter 4 (Eddard I) · Robert makes the offer in the crypts.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_4
+02 · Barrowlands · Book 1, chapter 12 (Eddard II) · Robert and Ned outpace the royal company.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_12
+03 · Darry · Book 1, chapter 16 (Eddard III) · Ned witnesses the judgment at Darry.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_16
+04 · King's Landing · Book 1, chapter 25 (Eddard V) · The early council meeting and suspicions precede Ned’s direct inquiries with Pycelle.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_25  https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_20
+
+Catelyn Stark
+01 · Winterfell · Book 1, chapter 14 (Catelyn III) · The attack prompts Catelyn’s decision to go south.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_14
+02 · White Harbor · Book 1, chapter 18 (Catelyn IV) · The sea voyage and the ship’s name are established.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_18
+03 · King's Landing · Book 1, chapter 20 (Eddard IV) · Ned and Catelyn discuss the attack in private.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_20
+04 · Crossroads Inn · Book 1, chapter 28 (Catelyn V) · Catelyn calls on the men at the inn to arrest Tyrion.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_28
+05 · The Bloody Gate · Book 1, chapter 34 (Catelyn VI) · Brynden greets the party.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_34
+06 · Gates of the Moon · Book 1, chapter 34 (Catelyn VI) · Mya Stone guides the night climb.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_34
+07 · The Eyrie · Book 1, chapter 40 (Catelyn VII) · Catelyn witnesses Bronn’s victory.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_40
+08 · Gulltown · Book 1, chapter 55 (Catelyn VIII) · Gulltown is her plan in chapter 40. Her actual crossing is established when the northern party arrives.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_55  https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_40  https://awoiaf.westeros.org/index.php/Gulltown
+09 · White Harbor · Book 1, chapter 55 (Catelyn VIII) · Catelyn reports hearing about Robb’s banners at White Harbor.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_55
+10 · Moat Cailin · Book 1, chapter 55 (Catelyn VIII) · Catelyn and Robb discuss the march and their options.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_55
+11 · The Twins · Book 1, chapter 59 (Catelyn IX) · The Freys accept the marriage agreement.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_59
+12 · Whispering Wood · Book 1, chapter 63 (Catelyn X) · Catelyn hears the ambush as it happens.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_63
+13 · Riverrun · Book 1, chapter 71 (Catelyn XI) · The hall debate ends with the proclamation.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_71
+14 · Bitterbridge · Book 2, chapter 22 (Catelyn II) · Catelyn arrives as the melee unfolds.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_22
+15 · Storm's End · Book 2, chapter 31 (Catelyn III) · The parley fails. See precision edit above.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_31
+16 · Riverrun · Book 2, chapter 55 (Catelyn VII) · This is the interview in the dungeon, after the return to Riverrun.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_55  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_39
+17 · Oldstones · Book 3, chapter 45 (Catelyn V) · Robb and Catelyn discuss succession at the old tombs.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45
+18 · The Twins · Book 3, chapter 51 (Catelyn VII) · Catelyn notices concealed armor during the wedding.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51
+19 · Oldstones · Book 3, chapter 81 (Epilogue) · Only the epilogue establishes who waits with the outlaws at Oldstones.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Epilogue  https://awoiaf.westeros.org/index.php/Oldstones
+
+Robb Stark
+01 · Winterfell · Book 1, chapter 53 (Bran VI) · Bran sees the army gathering after Ned’s arrest.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_53
+02 · Moat Cailin · Book 1, chapter 55 (Catelyn VIII) · Robb sets out his divided advance.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_55
+03 · The Twins · Book 1, chapter 59 (Catelyn IX) · The Freys permit the crossing.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_59
+04 · Whispering Wood · Book 1, chapter 63 (Catelyn X) · Jaime is taken alive.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_63
+05 · Riverrun · Book 1, chapter 71 (Catelyn XI) · The Greatjon makes his declaration.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_71
+06 · Oxcross · Book 2, chapter 39 (Catelyn V) · The victory is reported in chapter 32. The route past the Golden Tooth is explained in chapter 39.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_39  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_32  https://awoiaf.westeros.org/index.php/Battle_of_Oxcross
+07 · Ashemark · Book 2, chapter 39 (Catelyn V) · The capture itself is safe at 35. Keep this after the preceding note about the hidden track.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_39  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_35  https://awoiaf.westeros.org/index.php/Ashemark
+08 · The Crag · Book 2, chapter 55 (Catelyn VII) · The news of the capture is reported at Riverrun.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_55  https://awoiaf.westeros.org/index.php/The_Crag
+09 · Riverrun · Book 3, chapter 14 (Catelyn II) · Catelyn learns of the marriage upon her son’s return.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_14
+10 · Oldstones · Book 3, chapter 45 (Catelyn V) · The king considers his heir.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45
+11 · The Twins · Book 3, chapter 49 (Catelyn VI) · The company arrives for the wedding and attempts the reconciliation.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_49  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45
+
+Bran Stark
+01 · Winterfell · Book 1, chapter 9 (Tyrion I) · The fall occurs in chapter 8. Tyrion explains its consequences in the next chapter.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_9  https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_8
+02 · Tumbledown Tower · Book 3, chapter 9 (Bran I) · The travelers shelter at the tower.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_9
+03 · Queenscrown · Book 3, chapter 40 (Bran III) · Bran remembers the submerged path. The party sees men during the storm.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_40
+04 · Nightfort · Book 3, chapter 56 (Bran IV) · Sam leads the party through the gate.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56
+05 · Cave of the Three-Eyed Crow · Book 5, chapter 13 (Bran II) · Bran meets the three-eyed crow beneath the roots.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13
+
+Samwell Tarly
+01 · Barrowlands · Book 1, chapter 26 (Jon IV) · Sam tells Jon about his road north.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_26  https://awoiaf.westeros.org/index.php/Barrowlands
+02 · Castle Black · Book 1, chapter 48 (Jon VI) · Sam’s new post in the rookery is confirmed.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_48  https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_26
+03 · Whitetree · Book 2, chapter 13 (Jon II) · Sam is caring for the birds and dispatches one.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_13
+04 · Craster's Keep · Book 2, chapter 23 (Jon III) · Craster requests a map and Sam speaks to Gilly.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_23
+05 · Fist of the First Men · Book 2, chapter 43 (Jon V) · Use the correction above. This chapter names the horn and arrowheads. The dagger is established in the next book.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_43  https://awoiaf.westeros.org/index.php/Samwell_Tarly  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_18
+06 · Craster's Keep · Book 3, chapter 46 (Samwell III) · Chapter 33 ends with Gilly asking to flee. Chapter 46 confirms they escaped with her child.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_46  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_33
+07 · Whitetree · Book 3, chapter 46 (Samwell III) · Sam is unsure of the village and faces wights there.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_46
+08 · Nightfort · Book 3, chapter 56 (Bran IV) · Bran’s chapter establishes the oath and opening of the gate.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56
+09 · Castle Black · Book 3, chapter 78 (Samwell V) · Sam secures backing from both candidates. The actual vote is not revealed in this note.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_78  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_75
+10 · Eastwatch-by-the-Sea · Book 4, chapter 15 (Samwell II) · The mission discussed in chapter 5 is under way on the Blackbird.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_15  https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_5
+11 · Braavos · Book 4, chapter 35 (Samwell IV) · The delay in Braavos is described in chapter 26. Passage on the Cinnamon Wind is confirmed here.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_35  https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_26
+12 · Oldtown · Book 4, chapter 45 (Samwell V) · Sam enters the Citadel after sailing to Oldtown.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_45
+
+Theon Greyjoy
+01 · Winterfell · Book 1, chapter 53 (Bran VI) · Robb leaves Winterfell with the host.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_53  https://awoiaf.westeros.org/index.php/Theon_Greyjoy
+02 · Moat Cailin · Book 1, chapter 55 (Catelyn VIII) · Theon is among the men gathered when Catelyn arrives.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_55
+03 · The Twins · Book 1, chapter 59 (Catelyn IX) · Theon advocates an assault.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_59
+04 · Whispering Wood · Book 1, chapter 63 (Catelyn X) · Use the correction above. Theon calls for Jaime’s death after the ambush.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_63  https://awoiaf.westeros.org/index.php/Theon_Greyjoy  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_37
+05 · Riverrun · Book 1, chapter 71 (Catelyn XI) · Theon is with the northern lords in the hall.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_71
+06 · Seagard · Book 2, chapter 11 (Theon I) · Theon arrives aboard the Myraham carrying Robb’s offer.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_11  https://awoiaf.westeros.org/index.php/Theon_Greyjoy
+07 · Lordsport · Book 2, chapter 11 (Theon I) · Aeron blesses Theon at the port.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_11
+08 · Pyke · Book 2, chapter 24 (Theon II) · Theon is given orders to raid the western coast.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_24
+09 · Stony Shore · Book 2, chapter 37 (Theon III) · Theon explains the diversion to Dagmer.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_37
+10 · Winterfell · Book 2, chapter 50 (Theon IV) · Bran sees the castle fall in chapter 46. Theon faces the consequences in chapter 50.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_50  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_46
+11 · The Dreadfort · Book 5, chapter 20 (Reek II) · Theon is taken from his cell in chapter 12. His task in the Neck becomes clear here.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_20  https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_12
+12 · Moat Cailin · Book 5, chapter 20 (Reek II) · Theon brings Ramsay’s terms to the besieged garrison.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_20
+13 · Barrowton · Book 5, chapter 32 (Reek III) · Theon is brought to Lady Dustin at Barrow Hall.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_32
+14 · Winterfell · Book 5, chapter 62 (The Sacrifice) · The wedding is in chapter 37. Chapter 51 ends in midair. Their escape is confirmed here.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_62  https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_37  https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_51
+15 · Crofters' Village · Book 5, chapter 62 (The Sacrifice) · Asha sees her brother in the snowbound village.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_62
+
+Jaime Lannister
+01 · Winterfell · Book 1, chapter 8 (Bran II) · Bran sees Jaime and Cersei at the First Keep.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_8
+02 · King's Landing · Book 1, chapter 39 (Eddard X) · The confrontation happens in chapter 35. Jaime’s departure is confirmed after Ned wakes.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_39  https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_35
+03 · Golden Tooth · Book 1, chapter 55 (Catelyn VIII) · Catelyn hears of Jaime’s western victory.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_55
+04 · Riverrun · Book 1, chapter 63 (Catelyn X) · Edmure’s capture is reported in chapter 56. Chapter 63 establishes the three camps.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_63  https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_56
+05 · Whispering Wood · Book 1, chapter 63 (Catelyn X) · Jaime’s charge and capture are recounted.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_63
+06 · Riverrun · Book 1, chapter 71 (Catelyn XI) · After the siege is lifted, Jaime is reported in irons at Riverrun.
+    https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_71  https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_69
+07 · Inn of the Kneeling Man · Book 3, chapter 11 (Jaime II) · The purchase and change of route occur at the inn.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_11
+08 · Maidenpool · Book 3, chapter 21 (Jaime III) · The company finds the town sacked.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_21
+09 · Harrenhal · Book 3, chapter 37 (Jaime V) · Jaime tells Brienne about the king’s death in the baths.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_37  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_31
+10 · Brindlewood · Book 3, chapter 62 (Jaime VII) · Both the rescue and the news on the road are established.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_44  https://awoiaf.westeros.org/index.php/Brindlewood
+11 · King's Landing · Book 3, chapter 72 (Jaime IX) · The sword and search are entrusted to Brienne.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72  https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_67
+12 · Hayford Castle · Book 4, chapter 27 (Jaime III) · The column leaves the capital and travels by way of Hayford.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_27
+13 · Sow's Horn · Book 4, chapter 27 (Jaime III) · The same journey takes the company past Sow’s Horn.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_27
+14 · Harrenhal · Book 4, chapter 27 (Jaime III) · Jaime gives Bonifer Hasty command and releases prisoners.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_27
+15 · Darry · Book 4, chapter 30 (Jaime IV) · Lancel speaks privately to Jaime at Darry.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_30
+16 · Riverrun · Book 4, chapter 44 (Jaime VII) · Jaime has already dealt with Edmure in chapter 38. The Blackfish’s escape is confirmed here.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_44  https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_38
+17 · Raventree Hall · Book 5, chapter 48 (Jaime I) · Jaime negotiates the end of the siege at Raventree.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_48
+18 · Pennytree · Book 5, chapter 48 (Jaime I) · Brienne comes to Pennytree and asks him to follow her.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_48
+
+Brienne of Tarth
+01 · Evenfall Hall · Book 2, chapter 22 (Catelyn II) · The melee introduces the champion from Tarth. Earlier travel is supplied by the companion map.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_22  https://awoiaf.westeros.org/index.php/Brienne_of_Tarth
+02 · Bronzegate · Book 2, chapter 22 (Catelyn II) · The published itinerary places Bronzegate on the approach to the Reach.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_22  https://awoiaf.westeros.org/index.php/Bronzegate
+03 · Bitterbridge · Book 2, chapter 22 (Catelyn II) · Earlier approach from the east on the roseroad, from the companion itinerary.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_22  https://awoiaf.westeros.org/index.php/Brienne_of_Tarth
+04 · Highgarden · Book 2, chapter 22 (Catelyn II) · Brienne’s affiliation is established here. The wedding itself is known in the first book.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_22  https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_69  https://awoiaf.westeros.org/index.php/Highgarden
+05 · Bitterbridge · Book 2, chapter 22 (Catelyn II) · Renly honors Brienne’s victory by admitting her to the guard.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_22
+06 · Storm's End · Book 2, chapter 33 (Catelyn IV) · The parley precedes the death and flight by two chapters.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_33  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_31
+07 · Riverrun · Book 2, chapter 45 (Catelyn VI) · Brienne is sworn in chapter 39 and helps assess the enemy’s river attacks in chapter 45.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_45  https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_39
+08 · Inn of the Kneeling Man · Book 3, chapter 11 (Jaime II) · The departure with horses is shown.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_11
+09 · Maidenpool · Book 3, chapter 21 (Jaime III) · Jaime and Brienne fight after the ambush.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_21
+10 · Harrenhal · Book 3, chapter 44 (Jaime VI) · The rescue from the pit follows Jaime’s departure.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_44
+11 · Brindlewood · Book 3, chapter 62 (Jaime VII) · Both learn the wedding news on the way to the capital.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62  https://awoiaf.westeros.org/index.php/Brindlewood
+12 · King's Landing · Book 3, chapter 72 (Jaime IX) · Jaime sends her to seek the Stark girls.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72
+13 · Old Stone Bridge Inn · Book 4, chapter 4 (Brienne I) · Brienne parts with her two companions at the inn.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_4
+14 · Duskendale · Book 4, chapter 9 (Brienne II) · She commissions the new shield design and asks questions at the Dun Fort.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_9
+15 · Maidenpool · Book 4, chapter 14 (Brienne III) · Brienne and Podrick meet Nimble Dick and arrange for his help.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_14
+16 · The Whispers · Book 4, chapter 20 (Brienne IV) · Brienne confronts the former Brave Companions at the ruins.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_20
+17 · Maidenpool · Book 4, chapter 25 (Brienne V) · She leaves Maidenpool with Septon Meribald.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_25
+18 · Quiet Isle · Book 4, chapter 31 (Brienne VI) · The Elder Brother tells her which Stark daughter was with Sandor.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_31
+19 · Crossroads Inn · Book 4, chapter 37 (Brienne VII) · She fights to protect the children at the inn.
+    https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_37
+20 · Pennytree · Book 5, chapter 48 (Jaime I) · The encounter appears in Jaime’s chapter.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_48
+
+Davos Seaworth
+01 · Dragonstone · Book 2, chapter 10 (Davos I) · Stannis orders the letter mission to the northern ports.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_10
+02 · Storm's End · Book 2, chapter 42 (Davos II) · The boat enters the passage beneath the walls.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_42
+03 · King's Landing · Book 2, chapter 58 (Davos III) · Davos sees both the fire and the raised chain.
+    https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_58
+04 · Onion Rock · Book 3, chapter 5 (Davos I) · The rescue at sea resolves the fate of Davos after the battle.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_5
+05 · Dragonstone · Book 3, chapter 63 (Davos VI) · Davos himself reads the Watch’s message to the king.
+    https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_63
+06 · Eastwatch-by-the-Sea · Book 5, chapter 7 (Jon II) · Cotter Pyke reports that the envoys have already sailed for White Harbor.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_7  https://awoiaf.westeros.org/index.php/Davos_Seaworth
+07 · Sisterton · Book 5, chapter 9 (Davos I) · The voyage, landing and interview with Godric are all related here.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_9
+08 · White Harbor · Book 5, chapter 15 (Davos II) · Davos enters White Harbor without announcing himself and sees the ships.
+    https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_15  https://awoiaf.westeros.org/index.php/Davos_Seaworth
